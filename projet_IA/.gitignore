@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Datasets
+datasets/raw/*
+datasets/processed/*
+
+# Modèles IA volumineux
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Fichiers temporaires
+results/*
+uploads/*
+field_test/photos/

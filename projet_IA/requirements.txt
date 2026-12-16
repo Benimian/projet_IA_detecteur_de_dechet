@@ -1,0 +1,7 @@
+# ECO VISION - dépendances de l'application (serveur, base de données et détection)
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+ultralytics
+reportlab

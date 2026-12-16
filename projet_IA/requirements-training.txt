@@ -1,0 +1,6 @@
+# ECO VISION - dépendances pour préparer les données et entraîner (Colab / tests)
+-r requirements.txt
+ultralytics
+requests
+pytest
+httpx2
