@@ -25,8 +25,8 @@ Les 6 catégories : carton, verre, métal, papier, plastique, déchets divers.
 ## Installation
 
 ```bash
-git clone git@gitlab.com:benimianztech-group/eco-vision.git
-cd eco-vision
+git clone https://github.com/Benimian/projet_IA_detecteur_de_dechet.git
+cd projet_IA_detecteur_de_dechet/projet_IA
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
